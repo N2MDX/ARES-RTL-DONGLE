@@ -1,5 +1,4 @@
 ARES-RTL v1.0.2 by N2MDX - receive-only SDR program for RTL-SDR USB dongles
-UPDATE 12-23-26 - ADD THIS FILE TO FOLDER ExtIO_RTLTCP_improved2.dll
 
 FIRST TIME
  1. Unzip this package to a normal folder, for example C:\ARES-RTL
